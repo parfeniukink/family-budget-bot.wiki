@@ -23,6 +23,9 @@ Here the example with <u>[🔗 DigitalOcean](https://www.digitalocean.com)</u> i
 ssh root@104.248.31.231
 ```
 
+![ssh_connection](https://github.com/parfeniukink/family_budget_bot/assets/45270625/e0964bf0-2e15-4c14-97ba-ab212e3eed9a)
+
+
 ## 5. Update your system
 
 ```bash
